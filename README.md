@@ -1,11 +1,10 @@
 # ATOTIS Medical Center
 
-## Base di sviluppo attiva: V8 — La cura prende forma
+## Base di sviluppo attiva: V12 — ATOTIS Experience
 
-Decisione del 2 dicembre 2026: ripartire dalla V8 senza modifiche grafiche. Le V9, V10 e V11 sono esperimenti archiviati, non basi per le prossime revisioni.
+Decisione del 2 dicembre 2026: ripartire esclusivamente dalla V12, invariata. Le successive proposte grafiche, il menu verticale, la sagoma odontoiatrica e gli esperimenti 3D/WebGL non sono da riprendere. Non introdurre ulteriori modifiche senza indicazioni esplicite del cliente.
 
-- [Anteprima V8](https://gianfranco0305-max.github.io/Atotis-medical-center/anteprima-v8.html)
-- Sorgente di riferimento: `public/anteprima-v8.html`.
-- Conservare logo originale, immagini presenti nel repository e sei lettere interattive.
-- Concordare la prossima direzione creativa prima di modificare la V8.
-- Homepage React V2 mantenuta invariata; V8 resta una demo non ufficiale.
+- [Anteprima V12](https://gianfranco0305-max.github.io/Atotis-medical-center/anteprima-v12.html)
+- Sorgente: `public/anteprima-v12.html`.
+- Le altre anteprime sono conservate soltanto come storico tecnico.
+- Homepage React V2 invariata; V12 è una demo non ufficiale.
