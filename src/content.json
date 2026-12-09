@@ -1,0 +1,177 @@
+{
+  "services": [
+    {
+      "name": "Igiene e prevenzione",
+      "area": "Odontoiatria",
+      "desc": "Sedute di igiene professionale e prevenzione delle patologie dentali e gengivali."
+    },
+    {
+      "name": "Conservativa",
+      "area": "Odontoiatria",
+      "desc": "Cura delle lesioni dentali mediante restauri che preservano i tessuti sani."
+    },
+    {
+      "name": "Endodonzia",
+      "area": "Odontoiatria",
+      "desc": "Trattamento della polpa e dei canali radicolari per conservare il dente quando indicato."
+    },
+    {
+      "name": "Implantologia",
+      "area": "Odontoiatria",
+      "desc": "Soluzioni per sostituire elementi dentari mancanti."
+    },
+    {
+      "name": "Parodontologia",
+      "area": "Odontoiatria",
+      "desc": "Diagnosi e trattamento dei tessuti di sostegno del dente."
+    },
+    {
+      "name": "Gnatologia",
+      "area": "Odontoiatria",
+      "desc": "Valutazione della funzione masticatoria."
+    },
+    {
+      "name": "Ortodonzia",
+      "area": "Odontoiatria",
+      "desc": "Percorsi di correzione delle malocclusioni."
+    },
+    {
+      "name": "Ortodonzia invisibile",
+      "area": "Odontoiatria",
+      "desc": "Allineatori trasparenti personalizzati."
+    },
+    {
+      "name": "Protesi fissa",
+      "area": "Odontoiatria",
+      "desc": "Corone, ponti e restauri protesici."
+    },
+    {
+      "name": "Protesi mobile",
+      "area": "Odontoiatria",
+      "desc": "Dispositivi rimovibili per sostituire denti mancanti."
+    },
+    {
+      "name": "Odontoiatria estetica",
+      "area": "Odontoiatria",
+      "desc": "Trattamenti dedicati all’armonia del sorriso."
+    },
+    {
+      "name": "Pedodonzia",
+      "area": "Odontoiatria",
+      "desc": "Cure odontoiatriche dedicate ai bambini."
+    },
+    {
+      "name": "Chirurgia generale",
+      "area": "Medicina specialistica",
+      "desc": "Valutazioni specialistiche in ambito chirurgico."
+    },
+    {
+      "name": "Oncologia",
+      "area": "Medicina specialistica",
+      "desc": "Consulenze specialistiche in ambito oncologico."
+    },
+    {
+      "name": "Fisioterapia",
+      "area": "Medicina specialistica",
+      "desc": "Percorsi di riabilitazione funzionale."
+    },
+    {
+      "name": "Psicoterapia",
+      "area": "Medicina specialistica",
+      "desc": "Percorsi psicoterapeutici."
+    },
+    {
+      "name": "Logopedia",
+      "area": "Medicina specialistica",
+      "desc": "Valutazione dei disturbi del linguaggio e comunicazione."
+    },
+    {
+      "name": "Nutrizione",
+      "area": "Medicina specialistica",
+      "desc": "Consulenze dedicate all’alimentazione."
+    }
+  ],
+  "teams": [
+    [
+      "Team odontoiatrico",
+      [
+        [
+          "Dott. Manuel Betti",
+          "Odontoiatra"
+        ],
+        [
+          "Dott. Domenico Travaglini",
+          "Odontoiatra"
+        ],
+        [
+          "Dott.ssa Silvia Astolfi",
+          "Ortodontista"
+        ],
+        [
+          "Dott.ssa Giulia Tarquini",
+          "Igienista dentale"
+        ],
+        [
+          "Matthew Capulli",
+          "Odontotecnico"
+        ]
+      ]
+    ],
+    [
+      "Team medico",
+      [
+        [
+          "Dott. Pietro Campanaro",
+          "Medico chirurgo e nutrizionista"
+        ],
+        [
+          "Dott.ssa Anna Di Marco",
+          "Psicoterapeuta"
+        ],
+        [
+          "Dott.ssa Silvia Di Mauro",
+          "Logopedista"
+        ],
+        [
+          "Dott. Berardo De Berardis",
+          "Medico chirurgo oncologo"
+        ],
+        [
+          "Dott. Remo Di Paolo",
+          "Fisioterapista"
+        ]
+      ]
+    ]
+  ],
+  "contact": {
+    "phone": "0861 975403",
+    "mobile": "351 7665409",
+    "email": "info@centromedicoatotis.it",
+    "address": "Contrada Pratuccia, 4 — 64045 Isola del Gran Sasso d’Italia (TE)",
+    "hours": [
+      [
+        "Lunedì",
+        "14:30–19:00"
+      ],
+      [
+        "Martedì–Venerdì",
+        "09:00–12:30 / 14:30–19:00"
+      ],
+      [
+        "Sabato e domenica",
+        "Chiuso"
+      ]
+    ]
+  },
+  "technologies": [
+    "Laboratorio interno",
+    "TAC Cone Beam 3D",
+    "Scanner intraorale",
+    "Sedazione cosciente",
+    "Chirurgia computer guidata",
+    "Ortopanoramica",
+    "Sistema Damon",
+    "Ecografia"
+  ],
+  "verification": "Contenuti recuperati dalle anteprime precedenti; da confermare con il centro prima della pubblicazione ufficiale."
+}
