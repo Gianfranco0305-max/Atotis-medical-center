@@ -6,16 +6,34 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predev": "node scripts/check-images.mjs",
+    "prebuild": "node scripts/check-images.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint src scripts/*.mjs vite.config.js && prettier --check src scripts/*.mjs index.html vite.config.js",
+    "test": "node scripts/qa.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/bodoni-moda": "5.3.1",
+    "@fontsource-variable/dm-sans": "5.3.1",
     "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^6.0.5",
+    "autoprefixer": "^10.4.20",
+    "lucide-react": "^0.468.0",
+    "postcss": "^8.4.49",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "lucide-react": "^0.468.0",
     "tailwindcss": "^3.4.17",
-    "postcss": "^8.4.49",
-    "autoprefixer": "^10.4.20"
+    "three": "0.187.0",
+    "vite": "^6.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "@types/three": "0.187.0",
+    "oxlint": "1.98.0",
+    "playwright": "1.66.0",
+    "prettier": "3.10.3",
+    "typescript": "7.0.2"
   }
 }

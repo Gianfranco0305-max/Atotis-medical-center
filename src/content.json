@@ -95,51 +95,21 @@
     [
       "Team odontoiatrico",
       [
-        [
-          "Dott. Manuel Betti",
-          "Odontoiatra"
-        ],
-        [
-          "Dott. Domenico Travaglini",
-          "Odontoiatra"
-        ],
-        [
-          "Dott.ssa Silvia Astolfi",
-          "Ortodontista"
-        ],
-        [
-          "Dott.ssa Giulia Tarquini",
-          "Igienista dentale"
-        ],
-        [
-          "Matthew Capulli",
-          "Odontotecnico"
-        ]
+        ["Dott. Manuel Betti", "Odontoiatra"],
+        ["Dott. Domenico Travaglini", "Odontoiatra"],
+        ["Dott.ssa Silvia Astolfi", "Ortodontista"],
+        ["Dott.ssa Giulia Tarquini", "Igienista dentale"],
+        ["Matthew Capulli", "Odontotecnico"]
       ]
     ],
     [
       "Team medico",
       [
-        [
-          "Dott. Pietro Campanaro",
-          "Medico chirurgo e nutrizionista"
-        ],
-        [
-          "Dott.ssa Anna Di Marco",
-          "Psicoterapeuta"
-        ],
-        [
-          "Dott.ssa Silvia Di Mauro",
-          "Logopedista"
-        ],
-        [
-          "Dott. Berardo De Berardis",
-          "Medico chirurgo oncologo"
-        ],
-        [
-          "Dott. Remo Di Paolo",
-          "Fisioterapista"
-        ]
+        ["Dott. Pietro Campanaro", "Medico chirurgo e nutrizionista"],
+        ["Dott.ssa Anna Di Marco", "Psicoterapeuta"],
+        ["Dott.ssa Silvia Di Mauro", "Logopedista"],
+        ["Dott. Berardo De Berardis", "Medico chirurgo oncologo"],
+        ["Dott. Remo Di Paolo", "Fisioterapista"]
       ]
     ]
   ],
@@ -149,18 +119,9 @@
     "email": "info@centromedicoatotis.it",
     "address": "Contrada Pratuccia, 4 — 64045 Isola del Gran Sasso d’Italia (TE)",
     "hours": [
-      [
-        "Lunedì",
-        "14:30–19:00"
-      ],
-      [
-        "Martedì–Venerdì",
-        "09:00–12:30 / 14:30–19:00"
-      ],
-      [
-        "Sabato e domenica",
-        "Chiuso"
-      ]
+      ["Lunedì", "14:30–19:00"],
+      ["Martedì–Venerdì", "09:00–12:30 / 14:30–19:00"],
+      ["Sabato e domenica", "Chiuso"]
     ]
   },
   "technologies": [

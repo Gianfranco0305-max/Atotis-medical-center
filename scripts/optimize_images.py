@@ -35,3 +35,11 @@ for ch,target in enumerate((195,211,235)):
     z[:,:,ch]=np.where(blue,np.round(z[:,:,ch]*0.22+target*0.78),z[:,:,ch]).astype(np.uint8)
 Image.fromarray(z,"RGBA").save(root/"atotis-logo-dark.png",optimize=True)
 print("Logo",im.size,out.size)
+
+# Responsive lockup and favicon from the original brand file.
+out.resize((204,round(out.height*204/out.width)),Image.Resampling.LANCZOS).save(root/"brand.webp",quality=95,method=6)
+icon=out.crop((0,0,out.width,round(out.height*.55)))
+icon.thumbnail((64,64), Image.Resampling.LANCZOS)
+square=Image.new("RGBA",(64,64))
+square.paste(icon,((64-icon.width)//2,(64-icon.height)//2))
+square.save(root/"symbol.png")
